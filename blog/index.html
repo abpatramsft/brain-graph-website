@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Brain Graph Framework</title>
+  <meta name="description" content="Field notes on building a self-maintained, agent-navigable knowledge layer with the Open Knowledge Format (OKF v0.1)." />
+  <meta name="theme-color" content="#ffffff" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Brain Graph Framework — Blog" />
+  <meta property="og:description" content="Notes on knowledge graphs, OKF, and agent-navigable knowledge layers." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='8' fill='%23f4703a'/><circle cx='22' cy='40' r='5' fill='%233f6ef0'/><circle cx='78' cy='60' r='5' fill='%238b5cf6'/><circle cx='40' cy='78' r='5' fill='%23ec4d6b'/></svg>" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body class="blog-page">
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Brain Graph Framework home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="dot dot-core"></span>
+          <span class="dot dot-a"></span>
+          <span class="dot dot-b"></span>
+          <span class="dot dot-c"></span>
+        </span>
+        <span class="brand-name">Brain&nbsp;Graph&nbsp;Framework</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html#what">What it does</a>
+        <a href="../index.html#pipeline">Pipeline</a>
+        <a href="../index.html#how">How it works</a>
+        <a href="../index.html#integrations">Integrations</a>
+        <a href="index.html" aria-current="page">Blog</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-ghost" href="../index.html#how">Read the concept</a>
+        <a class="btn btn-solid" href="post.html?slug=brain-graph-azure-poc">Get started <span aria-hidden="true">→</span></a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="../index.html#what">What it does</a>
+      <a href="../index.html#pipeline">Pipeline</a>
+      <a href="../index.html#how">How it works</a>
+      <a href="../index.html#integrations">Integrations</a>
+      <a href="index.html">Blog</a>
+      <a class="btn btn-solid" href="post.html?slug=brain-graph-azure-poc">Get started →</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section blog-head">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Blog</span>
+          <h1 class="section-title">Notes on knowledge graphs</h1>
+          <p class="section-lede">
+            Field notes on building a self-maintained, agent-navigable knowledge
+            layer with the Open Knowledge Format.
+          </p>
+          <p class="blog-count" data-blog-count>Loading…</p>
+        </div>
+
+        <div class="blog-grid" data-blog="index" data-base=".">
+          <p class="blog-empty">Loading posts…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="Brain Graph Framework home">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="dot dot-core"></span>
+            <span class="dot dot-a"></span>
+            <span class="dot dot-b"></span>
+            <span class="dot dot-c"></span>
+          </span>
+          <span class="brand-name">Brain&nbsp;Graph&nbsp;Framework</span>
+        </a>
+        <p>An LLM-maintained wiki, modeled as a graph. The unifying brain for your knowledge layer.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <div>
+          <span class="footer-head">Product</span>
+          <a href="../index.html#what">What it does</a>
+          <a href="../index.html#pipeline">Pipeline</a>
+          <a href="../index.html#features">Capabilities</a>
+        </div>
+        <div>
+          <span class="footer-head">Learn</span>
+          <a href="../index.html#how">How it works</a>
+          <a href="../index.html#integrations">Integrations</a>
+          <a href="index.html">Blog</a>
+        </div>
+        <div>
+          <span class="footer-head">Format</span>
+          <a href="https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/" target="_blank" rel="noopener">OKF v0.1</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Brain Graph Framework</span>
+      <span>Built on the Open Knowledge Format · OKF v0.1</span>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/blog.js" defer></script>
+</body>
+</html>

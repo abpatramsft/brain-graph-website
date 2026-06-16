@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brain Graph Framework — A unified brain for your knowledge layer</title>
+  <meta name="description" content="Brain Graph Framework is an agent-based orchestrator that unifies structured and unstructured data across Azure into one coherent, locally-hosted knowledge graph — a centralized brain your agents can navigate. Built on the Open Knowledge Format (OKF v0.1)." />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Brain Graph Framework — A unified brain for your knowledge layer" />
+  <meta property="og:description" content="Agent-based orchestrator and unifier for your knowledge layer. A centralized brain for your agents, built on the Open Knowledge Format." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='8' fill='%23f4703a'/><circle cx='22' cy='40' r='5' fill='%233f6ef0'/><circle cx='78' cy='60' r='5' fill='%238b5cf6'/><circle cx='40' cy='78' r='5' fill='%23ec4d6b'/></svg>" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Brain Graph Framework home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="dot dot-core"></span>
+          <span class="dot dot-a"></span>
+          <span class="dot dot-b"></span>
+          <span class="dot dot-c"></span>
+        </span>
+        <span class="brand-name">Brain&nbsp;Graph&nbsp;Framework</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#what">What it does</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#how">How it works</a>
+        <a href="#integrations">Integrations</a>
+        <a href="#blog">Blog</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-ghost" href="#how">Read the concept</a>
+        <a class="btn btn-solid" href="blog/post.html?slug=brain-graph-azure-poc">Get started <span aria-hidden="true">→</span></a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#what">What it does</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#how">How it works</a>
+      <a href="#integrations">Integrations</a>
+      <a href="#blog">Blog</a>
+      <a class="btn btn-solid" href="blog/post.html?slug=brain-graph-azure-poc">Get started →</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <canvas id="viz" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-veil" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <a class="eyebrow" href="https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/" target="_blank" rel="noopener">
+          <span class="pulse" aria-hidden="true"></span>
+          Built on the Open Knowledge Format · OKF v0.1
+        </a>
+
+        <h1 class="hero-title">
+          A unified brain<br />
+          for your knowledge layer<span class="period">.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Brain Graph Framework is an agent-based orchestrator that unifies structured and
+          unstructured data across Azure into one coherent, locally-hosted
+          knowledge graph — a centralized brain your agents can navigate,
+          completely managed and maintained by your LLM.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-solid btn-lg" href="blog/post.html?slug=brain-graph-azure-poc">Give your agents a brain <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost btn-lg" href="#what">See what it does</a>
+        </div>
+
+        <div class="hero-rotator" aria-hidden="true">
+          <span class="rotator-label">One knowledge layer for your</span>
+          <span class="rotator" id="rotator"><span class="rotator-word">agents</span></span>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ============ INTRO / PROPOSITION ============ -->
+    <section class="section intro" id="what">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">The proposition</span>
+          <h2 class="section-title">
+            Your agents don't have a memory problem.
+            <span class="muted-title">They have a navigation problem.</span>
+          </h2>
+          <p class="section-lede">
+            Brain Graph Framework builds a light, locally-hosted knowledge graph in a wiki
+            structure — a single coherent layer over every database and data
+            source in your enterprise. No compression schema. No new runtime.
+            No new SDK. Just a maintainable bundle your LLM agent owns end to end.
+          </p>
+        </div>
+
+        <!-- "Just" cards -->
+        <div class="just-grid">
+          <article class="just-card reveal">
+            <div class="just-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+            </div>
+            <h3>Just markdown</h3>
+            <p>Readable in any editor, renderable on GitHub, indexable by any search tool. Zero lock-in.</p>
+          </article>
+
+          <article class="just-card reveal">
+            <div class="just-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6a2 2 0 0 1 2-2h5l2 2h5a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>
+            </div>
+            <h3>Just files</h3>
+            <p>Shippable as a tarball, hostable in any git repo, mountable on any filesystem. Portable by design.</p>
+          </article>
+
+          <article class="just-card reveal">
+            <div class="just-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3v18M6 7h11l-2.5 3L17 13H6"/></svg>
+            </div>
+            <h3>Just YAML frontmatter</h3>
+            <p>The few structured fields that must be queryable — <code>type</code>, <code>title</code>, <code>resource</code>, <code>tags</code>, <code>timestamp</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PIPELINE ============ -->
+    <section class="section pipeline" id="pipeline">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">The flow</span>
+          <h2 class="section-title">Inputs in. A coherent brain out.</h2>
+          <p class="section-lede">
+            Brain Graph Framework sits between your fragmented data sources and the agents
+            that need them — collapsing structured, unstructured, and
+            semi-structured knowledge into one navigable graph.
+          </p>
+        </div>
+
+        <!-- desktop: animated knowledge-unification flow -->
+        <div class="flowviz reveal">
+          <svg viewBox="0 0 1020 440" xmlns="http://www.w3.org/2000/svg" role="img"
+               aria-label="Structured, unstructured and semi-structured inputs flow into a central Brain Graph Framework and out to an answer engine, graph visualizer and a portable knowledge bundle.">
+            <defs>
+              <radialGradient id="brainGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f4703a" stop-opacity=".20"/>
+                <stop offset="55%" stop-color="#f59e42" stop-opacity=".06"/>
+                <stop offset="100%" stop-color="#f4703a" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <!-- port labels -->
+            <text class="vport" x="40" y="64">INPUTS</text>
+            <text class="vport" x="980" y="64" text-anchor="end">OUTPUTS</text>
+
+            <!-- connectors -->
+            <path class="conn flow-in"  data-c="#3f6ef0" d="M232 120 C 330 120, 372 196, 452 206"/>
+            <path class="conn flow-in"  data-c="#f4703a" d="M232 220 C 332 220, 372 214, 452 214"/>
+            <path class="conn flow-in"  data-c="#8b5cf6" d="M232 320 C 330 320, 372 230, 452 224"/>
+            <path class="conn flow-out" data-c="#ec4d6b" d="M568 206 C 650 200, 700 120, 788 120"/>
+            <path class="conn flow-out" data-c="#8b5cf6" d="M568 214 C 660 214, 700 220, 788 220"/>
+            <path class="conn flow-out" data-c="#f59e42" d="M568 224 C 650 232, 700 320, 788 320"/>
+
+            <!-- input nodes -->
+            <g>
+              <circle class="n-blue" cx="232" cy="120" r="6"/>
+              <text class="vlabel" x="214" y="115" text-anchor="end">Structured</text>
+              <text class="vsub"   x="214" y="133" text-anchor="end">Azure SQL · SQL Server</text>
+
+              <circle class="n-orange" cx="232" cy="220" r="6"/>
+              <text class="vlabel" x="214" y="215" text-anchor="end">Unstructured</text>
+              <text class="vsub"   x="214" y="233" text-anchor="end">Blob Storage · filesystem</text>
+
+              <circle class="n-purple" cx="232" cy="320" r="6"/>
+              <text class="vlabel" x="214" y="315" text-anchor="end">Semi-structured</text>
+              <text class="vsub"   x="214" y="333" text-anchor="end">REST APIs · MCP servers</text>
+            </g>
+
+            <!-- output nodes -->
+            <g>
+              <circle class="n-pink" cx="788" cy="120" r="6"/>
+              <text class="vlabel" x="806" y="115">Answer engine</text>
+              <text class="vsub"   x="806" y="133">graph-augmented RAG</text>
+
+              <circle class="n-purple" cx="788" cy="220" r="6"/>
+              <text class="vlabel" x="806" y="215">Graph visualizer</text>
+              <text class="vsub"   x="806" y="233">self-contained HTML</text>
+
+              <circle class="n-amber" cx="788" cy="320" r="6"/>
+              <text class="vlabel" x="806" y="315">Maintainable bundle</text>
+              <text class="vsub"   x="806" y="333">portable files</text>
+            </g>
+
+            <!-- moving particles injected here by app.js -->
+            <g id="flowParticles"></g>
+
+            <!-- brain cluster -->
+            <circle cx="510" cy="208" r="104" fill="url(#brainGlow)"/>
+            <g id="brainGroup">
+              <path class="bedge" d="M510 208 L478 184 M510 208 L542 184 M510 208 L468 214 M510 208 L552 214
+                                     M510 208 L490 238 M510 208 L530 238 M478 184 L490 168 M542 184 L530 168
+                                     M468 214 L460 240 M552 214 L560 240 M490 168 L530 168"/>
+              <circle class="bnode n-blue"   cx="490" cy="168" r="5"/>
+              <circle class="bnode n-orange" cx="530" cy="168" r="5"/>
+              <circle class="bnode" cx="478" cy="184" r="4.5" fill="#c9b8f0"/>
+              <circle class="bnode" cx="542" cy="184" r="4.5" fill="#c9b8f0"/>
+              <circle class="bnode n-purple" cx="468" cy="214" r="4.5"/>
+              <circle class="bnode n-pink"   cx="552" cy="214" r="4.5"/>
+              <circle class="bnode" cx="460" cy="240" r="4" fill="#f3c39b"/>
+              <circle class="bnode" cx="560" cy="240" r="4" fill="#f3c39b"/>
+              <circle class="bnode" cx="490" cy="238" r="4.5" fill="#c9b8f0"/>
+              <circle class="bnode" cx="530" cy="238" r="4.5" fill="#c9b8f0"/>
+              <circle class="bnode n-orange" cx="510" cy="208" r="8"/>
+            </g>
+            <text class="brain-label" x="510" y="300" text-anchor="middle">Brain Graph Framework</text>
+            <text class="brain-sub"   x="510" y="320" text-anchor="middle">Syntactic + semantic knowledge layer</text>
+          </svg>
+        </div>
+
+        <!-- mobile: vertical flow fallback -->
+        <div class="flowstack">
+          <div class="fs-group">
+            <p class="fs-h">Inputs</p>
+            <div class="fs-card"><span class="d" style="background:var(--blue)"></span><span><b>Structured</b><small>Azure SQL · SQL Server</small></span></div>
+            <div class="fs-card"><span class="d" style="background:var(--orange)"></span><span><b>Unstructured</b><small>Blob Storage · filesystem</small></span></div>
+            <div class="fs-card"><span class="d" style="background:var(--purple)"></span><span><b>Semi-structured</b><small>REST APIs · MCP servers</small></span></div>
+          </div>
+          <div class="fs-arrow"><svg width="20" height="34" viewBox="0 0 20 34" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 1v30m0 0-7-7m7 7 7-7"/></svg></div>
+          <div class="fs-brain"><b>Brain Graph Framework</b><small>Syntactic + semantic knowledge layer</small></div>
+          <div class="fs-arrow"><svg width="20" height="34" viewBox="0 0 20 34" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 1v30m0 0-7-7m7 7 7-7"/></svg></div>
+          <div class="fs-group">
+            <p class="fs-h">Outputs</p>
+            <div class="fs-card"><span class="d" style="background:var(--pink)"></span><span><b>Answer engine</b><small>graph-augmented RAG</small></span></div>
+            <div class="fs-card"><span class="d" style="background:var(--purple)"></span><span><b>Graph visualizer</b><small>self-contained HTML</small></span></div>
+            <div class="fs-card"><span class="d" style="background:var(--amber)"></span><span><b>Maintainable bundle</b><small>portable files</small></span></div>
+          </div>
+        </div>
+
+        <div class="legend reveal">
+          <span><i style="background:var(--blue)"></i>Structured</span>
+          <span><i style="background:var(--orange)"></i>Unstructured</span>
+          <span><i style="background:var(--purple)"></i>Semi-structured</span>
+          <span><i style="background:var(--pink)"></i>Outputs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT Brain Graph Framework DOES ============ -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Capabilities</span>
+          <h2 class="section-title">What Brain Graph Framework does</h2>
+          <p class="section-lede">
+            Five composable layers take you from raw, scattered data sources to a
+            validated, queryable, visual knowledge graph.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="feature-num">01</span>
+            <h3>Standard Knowledge Layer</h3>
+            <p>
+              Leverage tools and specs to interact with each data source and build
+              a uniform syntactic layer — based on the OKF v0.1 format — capturing
+              every direct relation between databases across your enterprise.
+            </p>
+            <span class="feature-tags">Tools · Specs · OKF&nbsp;v0.1 · Syntactic</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-num">02</span>
+            <h3>Enriched Semantic Layer</h3>
+            <p>
+              An enrichment workflow surfaces non-linear and semantic correlations
+              between tables and databases — bridging structured, unstructured, and
+              semi-structured knowledge formats.
+            </p>
+            <span class="feature-tags">Enrichment · Semantic · Correlation</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-num">03</span>
+            <h3>Structural Validation</h3>
+            <p>
+              A quality-control skill runs continuous consistency checks on the
+              semantic layer — minimizing LLM-hallucinated edges and ensuring full
+              compliance with the OKF v0.1 format.
+            </p>
+            <span class="feature-tags">Validation · Quality · Consistency</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-num">04</span>
+            <h3>Graph RAG Retrieval</h3>
+            <p>
+              A collection of agent skills and tools that fuses in-memory BM25
+              retrieval with graph-based, cross-linked database navigation — giving
+              your agent both recall and reasoning.
+            </p>
+            <span class="feature-tags">BM25 · Graph&nbsp;RAG · Navigation</span>
+          </article>
+
+          <article class="feature-card reveal feature-wide">
+            <span class="feature-num">05</span>
+            <h3>Graph Visualizer</h3>
+            <p>
+              An intuitive, interactive, fully self-contained HTML visualizer lets
+              admins manage, audit, and maintain the uniform semantic knowledge
+              layer — no server, no build step, just a file you can open anywhere.
+            </p>
+            <span class="feature-tags">HTML · Interactive · Self-contained · Auditable</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section how" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Workflow</span>
+          <h2 class="section-title">How it works</h2>
+          <p class="section-lede">A loop you can run, refactor, and re-run — entirely from the command line.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">01</span>
+            <div class="step-body">
+              <h3>Understand the OKF spec</h3>
+              <p>
+                Start from the Open Knowledge Format: a centralized knowledge-navigation
+                layer built from simple, portable, interoperable wikis that augment any
+                system as a filesystem artifact.
+              </p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">02</span>
+            <div class="step-body">
+              <h3>Identify your systems</h3>
+              <p>
+                Map the databases, APIs, and stores to integrate. Use MCP servers or
+                prebuilt scripts for tool and data-source access, then define a knowledge
+                catalog so the agent has context about every source.
+              </p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">03</span>
+            <div class="step-body">
+              <h3>Produce &amp; enrich the bundle</h3>
+              <p>
+                Refactor the scaffolded skills to your tools and DBs. Run
+                <code>/okf-producer</code> to create the first syntactic bundle, then
+                <code>/okf-enrich</code> to add semantic understanding and non-linear links.
+              </p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">04</span>
+            <div class="step-body">
+              <h3>Visualize &amp; query</h3>
+              <p>
+                Use the <code>graph-viz</code> package to generate a custom HTML view of your
+                whole ecosystem for maintenance and auditing — and call <code>/okf-query</code>
+                to retrieve answers with Graph-augmented RAG.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ INTEGRATIONS ============ -->
+    <section class="section integrations" id="integrations">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Plugs into your stack</span>
+          <h2 class="section-title">Connect the sources you already run</h2>
+          <p class="section-lede">
+            Brain Graph Framework reads from structured and unstructured stores alike — and
+            extends to anything you can expose as an API, MCP server, or script.
+          </p>
+        </div>
+
+        <figure class="okf-flow reveal">
+          <div class="okf-flow-panel">
+            <svg viewBox="0 150 1120 286" xmlns="http://www.w3.org/2000/svg" role="img"
+                 aria-label="Azure data sources feed GitHub Copilot, acting as the agent orchestrator, which runs the Brain Graph framework to produce a Knowledge Bundle.">
+              <defs>
+                <radialGradient id="okfBg" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#7a4dff" stop-opacity=".18"/>
+                  <stop offset="60%" stop-color="#7a4dff" stop-opacity=".05"/>
+                  <stop offset="100%" stop-color="#7a4dff" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="okfCg" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#5546e6" stop-opacity=".16"/>
+                  <stop offset="100%" stop-color="#5546e6" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="okfOg" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#e8620e" stop-opacity=".14"/>
+                  <stop offset="100%" stop-color="#e8620e" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="okfSql" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#4f8bf0"/><stop offset="1" stop-color="#2f6bed"/>
+                </linearGradient>
+              </defs>
+
+              <text class="zlabel" x="206" y="172" text-anchor="middle">AZURE · SOURCES</text>
+              <text class="zlabel" x="590" y="172" text-anchor="middle">AGENT ORCHESTRATOR · FRAMEWORK</text>
+              <text class="zlabel" x="930" y="172" text-anchor="middle">OUTPUT</text>
+
+              <rect class="azurebox" x="56" y="190" width="300" height="214" rx="22"/>
+              <text class="zlabel" x="80" y="218" fill="#2f6bed" letter-spacing=".1em">MICROSOFT AZURE</text>
+
+              <path class="conn pflow" data-c="var(--azure)" data-n="3" d="M356 270 C 404 270, 408 296, 432 300"/>
+              <path class="conn pflow" data-c="var(--cyan)" data-n="3" d="M356 340 C 404 340, 408 308, 432 304"/>
+              <path class="conn pflow" data-c="#aab0bb" data-n="2" d="M356 392 C 406 392, 408 312, 432 308"/>
+
+              <path class="conn pflow" data-c="var(--brand)" data-n="5" data-r="3.6" data-spd="0.0019" d="M748 300 C 800 300, 836 300, 882 300"/>
+              <text class="bundlecap" x="816" y="288" text-anchor="middle">builds →</text>
+
+              <g transform="translate(112,270)">
+                <ellipse cx="0" cy="-15" rx="19" ry="6" fill="#bcd8ff"/>
+                <path d="M-19 -15 V13 a19 6 0 0 0 38 0 V-15" fill="url(#okfSql)"/>
+                <ellipse cx="0" cy="-15" rx="19" ry="6" fill="#cfe3ff"/>
+                <text x="0" y="6" text-anchor="middle" font-family="var(--font-sans)" font-weight="700" font-size="11" fill="#fff">SQL</text>
+              </g>
+              <text class="nlabel" x="150" y="266">Azure SQL</text>
+              <text class="nsub" x="150" y="283">relational tables</text>
+
+              <g transform="translate(112,340)">
+                <path d="M0 -17 L15 -8 L15 8 L0 17 L-15 8 L-15 -8 Z" fill="#2f6bed"/>
+                <text x="0" y="-1" text-anchor="middle" font-family="var(--font-mono)" font-size="8" fill="#fff">10</text>
+                <text x="0" y="9" text-anchor="middle" font-family="var(--font-mono)" font-size="8" fill="#bcd8ff">01</text>
+              </g>
+              <text class="nlabel" x="150" y="336">Azure Blob Storage</text>
+              <text class="nsub" x="150" y="353">objects &amp; documents</text>
+
+              <g transform="translate(96,392)">
+                <circle cx="0" cy="0" r="3" fill="#aab0bb"/><circle cx="12" cy="0" r="3" fill="#aab0bb"/><circle cx="24" cy="0" r="3" fill="#aab0bb"/>
+              </g>
+              <text class="nsub" x="150" y="396" font-size="11.5">and more to come</text>
+
+              <rect class="enginebox" x="430" y="208" width="320" height="184" rx="24"/>
+
+              <circle class="glowpulse" cx="512" cy="298" r="50" fill="url(#okfCg)"/>
+              <g transform="translate(512,298) scale(0.72)">
+                <path d="M-44 4 a44 40 0 0 1 88 0" fill="none" stroke="#14161c" stroke-width="7" stroke-linecap="round"/>
+                <rect x="-50" y="2" width="12" height="26" rx="6" fill="#14161c"/>
+                <rect x="38" y="2" width="12" height="26" rx="6" fill="#14161c"/>
+                <rect x="-38" y="-26" width="76" height="66" rx="30" fill="#14161c"/>
+                <rect x="-30" y="-12" width="60" height="26" rx="13" fill="#fff"/>
+                <circle cx="-13" cy="1" r="8.5" fill="#14161c"/><circle cx="13" cy="1" r="8.5" fill="#14161c"/>
+                <circle cx="-13" cy="1" r="3.4" fill="#fff"/><circle cx="13" cy="1" r="3.4" fill="#fff"/>
+                <rect x="-12" y="22" width="6" height="9" rx="2" fill="#fff"/>
+                <rect x="6" y="22" width="6" height="9" rx="2" fill="#fff"/>
+                <circle cx="0" cy="-34" r="3.4" fill="var(--brand)"/>
+                <line x1="0" y1="-26" x2="0" y2="-31" stroke="#14161c" stroke-width="3"/>
+              </g>
+              <text class="corelabel" x="512" y="362" text-anchor="middle">GitHub Copilot</text>
+              <text class="coresub" x="512" y="378" text-anchor="middle">agent orchestrator</text>
+
+              <g class="spin">
+                <path class="loop" d="M556 290 A 36 22 0 0 1 624 290"/>
+                <path class="loop" d="M624 310 A 36 22 0 0 1 556 310"/>
+                <path d="M624 290 l 0 -6 l 6 5 z" fill="var(--brand)"/>
+                <path d="M556 310 l 0 6 l -6 -5 z" fill="var(--brand)"/>
+              </g>
+
+              <circle class="glowpulse" cx="668" cy="300" r="62" fill="url(#okfBg)"/>
+              <g transform="translate(668,300)">
+                <path class="bedge" d="M0 0 L-20 -28 M0 0 L20 -28 M0 0 L-32 -12 M0 0 L32 -12 M0 0 L-24 18 M0 0 L24 18 M-20 -28 L-8 -40 M20 -28 L8 -40 M-32 -12 L-40 8 M32 -12 L40 8 M-8 -40 L8 -40"/>
+                <circle class="bnode" cx="-8" cy="-40" r="4.5" fill="var(--amber)"/>
+                <circle class="bnode" cx="8" cy="-40" r="4.5" fill="var(--azure)"/>
+                <circle class="bnode" cx="-20" cy="-28" r="4" fill="#b9b3ea"/>
+                <circle class="bnode" cx="20" cy="-28" r="4" fill="#b9b3ea"/>
+                <circle class="bnode" cx="-32" cy="-12" r="4" fill="var(--violet)"/>
+                <circle class="bnode" cx="32" cy="-12" r="4" fill="var(--rose)"/>
+                <circle class="bnode" cx="-40" cy="8" r="3.6" fill="#c7c2ee"/>
+                <circle class="bnode" cx="40" cy="8" r="3.6" fill="#c7c2ee"/>
+                <circle class="bnode" cx="-24" cy="18" r="4" fill="#b9b3ea"/>
+                <circle class="bnode" cx="24" cy="18" r="4" fill="#b9b3ea"/>
+                <circle class="bnode" cx="0" cy="0" r="7" fill="var(--brand)"/>
+              </g>
+              <text class="corelabel" x="668" y="362" text-anchor="middle">Brain Graph</text>
+              <text class="coresub" x="668" y="378" text-anchor="middle">framework · OKF v0.1</text>
+
+              <circle class="glowpulse" cx="930" cy="300" r="60" fill="url(#okfOg)"/>
+              <g transform="translate(930,300)">
+                <rect x="-26" y="-30" width="46" height="58" rx="6" fill="#e9e7fb"/>
+                <rect x="-20" y="-26" width="46" height="58" rx="6" fill="#f5f3ff" stroke="#bcb4f0" stroke-width="1.4"/>
+                <line x1="-12" y1="-12" x2="18" y2="-12" stroke="#8f83ee" stroke-width="1.8"/>
+                <line x1="-12" y1="-3" x2="18" y2="-3" stroke="#bcb4f0" stroke-width="1.8"/>
+                <line x1="-12" y1="6" x2="18" y2="6" stroke="#bcb4f0" stroke-width="1.8"/>
+                <line x1="-12" y1="15" x2="6" y2="15" stroke="#bcb4f0" stroke-width="1.8"/>
+                <g transform="translate(14,22)">
+                  <circle cx="0" cy="0" r="9" fill="var(--brand)"/>
+                  <circle cx="-3" cy="-3" r="1.6" fill="#fff"/><circle cx="3" cy="-2" r="1.6" fill="#fff"/><circle cx="0" cy="3" r="1.6" fill="#fff"/>
+                  <path d="M-3 -3 L3 -2 L0 3 Z" stroke="#fff" stroke-width=".8" fill="none"/>
+                </g>
+              </g>
+              <text class="corelabel" x="930" y="368" text-anchor="middle">Knowledge Bundle</text>
+              <text class="coresub" x="930" y="384" text-anchor="middle">markdown · YAML · files</text>
+
+              <g class="okf-particles"></g>
+            </svg>
+          </div>
+          <div class="okf-flow-strip">
+            <b>Azure data</b><span class="arr">──→</span>
+            <b>GitHub Copilot × Brain Graph framework</b><span class="arr">──→</span>
+            <b>Knowledge Bundle</b>
+          </div>
+          <figcaption>No new runtime · no SDK · just a portable markdown graph your agent maintains</figcaption>
+        </figure>
+
+        <div class="integ-grid reveal">
+          <div class="integ-col">
+            <span class="integ-head">Structured databases</span>
+            <ul>
+              <li>Azure SQL Server</li>
+              <li>SQL Server (local)</li>
+            </ul>
+          </div>
+          <div class="integ-col">
+            <span class="integ-head">Unstructured stores</span>
+            <ul>
+              <li>Local filesystem</li>
+              <li>Azure Blob Storage</li>
+            </ul>
+          </div>
+          <div class="integ-col">
+            <span class="integ-head">Extend to anything</span>
+            <ul>
+              <li>Any REST / GraphQL API</li>
+              <li>Any MCP server</li>
+              <li>Any script-exposed DB</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="integ-future reveal">
+          <span class="integ-future-head">
+            Future integrations
+            <span class="soon-badge">Coming soon</span>
+          </span>
+          <ul class="integ-future-list">
+            <li>Cosmos DB</li>
+            <li>Document DBs</li>
+          </ul>
+        </div>
+
+        <p class="integ-note reveal">
+          + anything that can be exposed as an API, an MCP server, or a database via a script.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ BLOG ============ -->
+    <section class="section blog" id="blog">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">From the blog</span>
+          <h2 class="section-title">Notes on knowledge graphs</h2>
+          <p class="section-lede">
+            Field notes on building a self-maintained, agent-navigable knowledge
+            layer with the Open Knowledge Format.
+          </p>
+        </div>
+
+        <div class="blog-grid" data-blog="home" data-base="blog" data-limit="3">
+          <p class="blog-empty">Loading posts…</p>
+        </div>
+
+        <div class="blog-more reveal">
+          <a class="btn btn-ghost" href="blog/index.html">View all posts <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section cta" id="cta">
+      <div class="container">
+        <div class="cta-card reveal">
+          <canvas id="vizMini" class="cta-canvas" aria-hidden="true"></canvas>
+          <div class="cta-content">
+            <h2>Give your agents a brain.</h2>
+            <p>
+              Turn every scattered database into one coherent, navigable knowledge
+              layer — portable, validated, and entirely yours.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-solid btn-lg" href="blog/post.html?slug=brain-graph-azure-poc">Get started <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost btn-lg" href="https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/" target="_blank" rel="noopener">Read about OKF</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Brain Graph Framework home">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="dot dot-core"></span>
+            <span class="dot dot-a"></span>
+            <span class="dot dot-b"></span>
+            <span class="dot dot-c"></span>
+          </span>
+          <span class="brand-name">Brain&nbsp;Graph&nbsp;Framework</span>
+        </a>
+        <p>An LLM-maintained wiki, modeled as a graph. The unifying brain for your knowledge layer.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <div>
+          <span class="footer-head">Product</span>
+          <a href="#what">What it does</a>
+          <a href="#pipeline">Pipeline</a>
+          <a href="#features">Capabilities</a>
+        </div>
+        <div>
+          <span class="footer-head">Learn</span>
+          <a href="#how">How it works</a>
+          <a href="#integrations">Integrations</a>
+          <a href="#blog">Blog</a>
+        </div>
+        <div>
+          <span class="footer-head">Format</span>
+          <a href="https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/" target="_blank" rel="noopener">OKF v0.1</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Brain Graph Framework</span>
+      <span>Built on the Open Knowledge Format · OKF v0.1</span>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+  <script src="assets/blog.js" defer></script>
+</body>
+</html>
